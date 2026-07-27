@@ -9,6 +9,8 @@
         color:black
     }
 </style>
+<link rel="stylesheet" href="{{ asset('css/home_css.css') }}">
+@include('pages.header')
 
 <div class="container">
     <div class="row justify-content-center">
@@ -53,7 +55,7 @@
     </div>
 </div>
 
-
+@include('pages.footer')
 
 <script>
     axios.defaults.headers.common['X-CSRF-TOKEN'] = document.querySelector('meta[name="csrf-token"]').getAttribute('content');

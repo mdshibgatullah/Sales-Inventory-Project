@@ -27,7 +27,7 @@
 
 <div>
     @yield('content')
-</div>
+</div>7
 <script>
 
 </script>

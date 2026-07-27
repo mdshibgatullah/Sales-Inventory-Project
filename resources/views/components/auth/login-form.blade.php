@@ -4,6 +4,9 @@
         padding-left: 13px !important;
     }
 </style>
+<link rel="stylesheet" href="{{ asset('css/home_css.css') }}">
+
+@include('pages.header')
 
 <div class="container">
     <div class="row justify-content-center">
@@ -30,6 +33,9 @@
         </div>
     </div>
 </div>
+
+<!-- FOOTER -->
+@include('pages.footer')
 
 
 <script>
