@@ -2,7 +2,7 @@
   <div class="container">
     <div class="row g-4">
       <div class="col-lg-4">
-        <img src="{{ asset('images/logo.png') }}" width="90" class="mb-3" alt="Logo">
+        <img src="{{ asset('images/logo-white.png') }}" width="90" class="mb-3" alt="Logo">
         <p>Powerful POS Solution for Modern Business</p>
         <div class="mt-3">
           <span class="social-icon"><i class="fa-brands fa-facebook-f"></i></span>
